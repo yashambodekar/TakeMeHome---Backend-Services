@@ -1,0 +1,38 @@
+
+[
+    {"stationId": "P01", "name": "PCMC", "lines": ["PURPLE"]},
+    {"stationId": "P02", "name": "Sant Tukaram Nagar", "lines": ["PURPLE"]},
+    {"stationId": "P03", "name": "Bhosari", "lines": ["PURPLE"]},
+    {"stationId": "P04", "name": "Kasarwadi", "lines": ["PURPLE"]},
+    {"stationId": "P05", "name": "Phugewadi", "lines": ["PURPLE"]},
+    {"stationId": "P06", "name": "Dapodi", "lines": ["PURPLE"]},
+    {"stationId": "P07", "name": "Bopodi", "lines": ["PURPLE"]},
+    {"stationId": "P08", "name": "Khadki", "lines": ["PURPLE"]},
+    {"stationId": "P09", "name": "Range Hill", "lines": ["PURPLE"]},
+    {"stationId": "P10", "name": "Shivaji Nagar", "lines": ["PURPLE"]},
+    {
+        "stationId": "INT01",
+        "name": "Civil Court",
+        "lines": ["PURPLE", "AQUA"],
+        "isInterchange": true
+    },
+    {"stationId": "P12", "name": "Budhwar Peth", "lines": ["PURPLE"]},
+    {"stationId": "P13", "name": "Mandai", "lines": ["PURPLE"]},
+    {"stationId": "P14", "name": "Swargate", "lines": ["PURPLE"]},
+
+    {"stationId": "A01", "name": "Vanaz", "lines": ["AQUA"]},
+    {"stationId": "A02", "name": "Anand Nagar", "lines": ["AQUA"]},
+    {"stationId": "A03", "name": "Ideal Colony", "lines": ["AQUA"]},
+    {"stationId": "A04", "name": "Nal Stop", "lines": ["AQUA"]},
+    {"stationId": "A05", "name": "Garware College", "lines": ["AQUA"]},
+    {"stationId": "A06", "name": "Deccan Gymkhana", "lines": ["AQUA"]},
+    {"stationId": "A07", "name": "Chhatrapati Sambhaji Udyan", "lines": ["AQUA"]},
+    {"stationId": "A08", "name": "PMC", "lines": ["AQUA"]},
+    {"stationId": "A10", "name": "Mangalwar Peth", "lines": ["AQUA"]},
+    {"stationId": "A11", "name": "Pune Railway Station", "lines": ["AQUA"]},
+    {"stationId": "A12", "name": "Ruby Hall Clinic", "lines": ["AQUA"]},
+    {"stationId": "A13", "name": "Bund Garden", "lines": ["AQUA"]},
+    {"stationId": "A14", "name": "Yerawada", "lines": ["AQUA"]},
+    {"stationId": "A15", "name": "Kalyani Nagar", "lines": ["AQUA"]},
+    {"stationId": "A16", "name": "Ramwadi", "lines": ["AQUA"]}
+]

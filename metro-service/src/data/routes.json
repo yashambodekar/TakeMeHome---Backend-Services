@@ -1,0 +1,55 @@
+
+[
+    {
+        "routeId": "PURPLE",
+        "name": "Purple Line",
+        "color": "#A855A0",
+        "source": "P01",
+        "destination": "P14",
+        "totalDistanceKm": 17.5,
+        "totalTravelTimeMinutes": 34,
+        "stations": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P05",
+            "P06",
+            "P07",
+            "P08",
+            "P09",
+            "P10",
+            "INT01",
+            "P12",
+            "P13",
+            "P14"
+        ]
+    },
+    {
+        "routeId": "AQUA",
+        "name": "Aqua Line",
+        "color": "#06B6D4",
+        "source": "A01",
+        "destination": "A16",
+        "totalDistanceKm": 14.5,
+        "totalTravelTimeMinutes": 37,
+        "stations": [
+            "A01",
+            "A02",
+            "A03",
+            "A04",
+            "A05",
+            "A06",
+            "A07",
+            "A08",
+            "INT01",
+            "A10",
+            "A11",
+            "A12",
+            "A13",
+            "A14",
+            "A15",
+            "A16"
+        ]
+    }
+]
